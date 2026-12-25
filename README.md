@@ -2,8 +2,6 @@
 
 # AB LoRA from URL: load a LoRA by its link in ComfyUI
 
-**Paste a download link, get the LoRA applied to your model; no manual download into the loras folder.**
-
 <br />
 
 [![Star this repo](https://img.shields.io/github/stars/a-und-b/ComfyUI_LoRA_from_URL?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/a-und-b/ComfyUI_LoRA_from_URL/stargazers)
@@ -16,7 +14,8 @@
 
 <br />
 
-![Load Checkpoint feeds its model into AB LoRA from URL, which has a URL field and a strength](example_workflows/ab-lora-from-url-load-lora-by-link-preview.png)
+<img src="assets/banner-readme.png" align="top" width="100%" alt="AB LoRA from URL: Paste a download link, get the LoRA applied to your model.">
+<img src="example_workflows/ab-lora-from-url-load-lora-by-link-preview.png" align="top" width="100%" alt="Load Checkpoint feeds its model into AB LoRA from URL, which has a URL field and a strength">
 
 ---
 
